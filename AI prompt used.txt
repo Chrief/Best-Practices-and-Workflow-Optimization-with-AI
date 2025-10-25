@@ -1,0 +1,1 @@
+prompt : Identify and fix layout bugs then refactor it into a reusable component (eg. card(title, price, features).
